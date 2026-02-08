@@ -1,5 +1,19 @@
+# dependencies
+node_modules
+.pnpm-store
+
+# env
 .env
 .env.*
-coverage
-artifacts
-cache
+
+# Hardhat
+contracts/artifacts
+contracts/cache
+contracts/typechain-types
+
+# Next.js
+frontend/.next
+frontend/out
+
+# OS
+.DS_Store
